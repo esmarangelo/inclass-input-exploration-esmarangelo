@@ -1,0 +1,25 @@
+1. What does each function from the Scanner class do?
+
+- next: receives the string input without the new line (\n) value, same with other functions except nextLine
+- nextLine: receives the string input including the new line (\n) value
+- nextByte: receives the byte input from a value of -128 to 127
+- nextInt: receives the integer input
+- nextBoolean: receives the boolean input (strictly true or false)
+- nextFloat: receives the float input with a maximum of 7 decimal digits
+- nextDouble: receives the double input with a maximum of 15 decimal digits
+- nextShort: receives the short input
+- nextLong: receives the long input
+
+2. Think about a use-case for the following functions:
+
+You may enter the use-case after colon or on the next line. Explain why the use-case works.
+
+a. nextInt: This could be used in sign-up pages with areas such as age.
+b. nextLine: This could also be used in sign-up pages where texts are utilized--names, emails, basic information, and the like.
+c. nextDouble: This function could be used when calculating with decimals for more precision.
+d. nextLong: This function could be used for finance applications involving larger numbers where a long variable would be much more
+			 appropriate than int.
+
+3. In your own words, why do you think Scanner offers so many different methods to get the input from the user?
+	
+	: I believe there are various methods to get inputs because these could be used in many different situations depending on what is appropriate. Such are cases with sign up pages where we need to get a name and a string input would be appropriate. I think that these would also help to make processing faster by assigning specific variables to specific functions.
